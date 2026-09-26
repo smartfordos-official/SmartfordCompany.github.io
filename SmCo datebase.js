@@ -67,38 +67,74 @@ const Newsdatabase = [{
   <p>
     Вышло новое обновление SMOS 2.5, В этом обновлении мы немного улушчили систему, добавив приложение с новостями SMOS, это будет последняя версия SMOS сделанная на базе PowerPoint.
   </p><p>Далее наша система перейдет в Web формат и будет сделана на базе TypeScript. Засчет этого ситема станет более функциональной и простой</p><p>В ближайшее время также завершится поддержка SMOS версии 1.</p>`, author: "Smartford Insider"
+},
+{
+  id:8 ,name: "Обновление нашего сайта?", data: {
+      day: "26.", month: "09.", year: "2026",
+  }, preview: "source/images/News_images/SmartfordOS 2.0 relise.png", text: `
+  <p>
+    Новое обновление сайта добавило для каждой версии системы в магазине свою страницу.
+  </p><p>У каждой версии ситемы теперь есть свое описание, которое вы можете прочитать перейдя на страницу ондой из систем.</p>`, author: "Smartford Insider"
 }]
 const SMOSdatabase = [
   {title:"SmartfordOS 2.5 ",
+  product_page_link: "ProductPage.html?id=1", 
   download_link:"https://drive.google.com/uc?export=download&id=1-JzVFeCc1a7152ycIt0B4g2__mQyKwZ4",
-  preview_link:"source/images/News_images/SmartfordOS 2.0 relise.png"
+  preview_link:"source/images/News_images/SmartfordOS 2.0 relise.png",
+  description:`<b>SmartfordOS 2.5</b> - Новейшая версия <i>SmartfordOS</i>. 
+  Данная версия SmartfordOS - последняя на базе PowerPoint. Её поддержка завершится через 1 месяц после выхода новой версии на базе Web приложения. 
+  `,
 },
 {title:"SmartfordOS 1.5 ",
+  product_page_link: "ProductPage.html?id=2",
   download_link:"https://drive.google.com/uc?export=download&id=17CTxdJcrBh97teiECSa8jmdZ4HSo-KbB",
-  preview_link:"source/images/News_images/SmartfordOS 1.2 relise.png"
+  preview_link:"source/images/News_images/SmartfordOS 1.2 relise.png",
+  description:`<b>SmartfordOS 1.5</b> - последняя версия <i>SmartfordOS</i> версии 1. 
+  Эта сюорка - последнее обновление для SmartfordOS 1. Её поддержка закончилась! 
+  `,
 },
   {title:"SmartfordOS 2.2 ",
-  download_link:"https://drive.google.com/uc?export=download&id=1xBIveIH4i8oRew6vn8NcXRCJv4kT4mg4",
-  preview_link:"source/images/News_images/SmartfordOS 2.0 relise.png"
+  product_page_link: "ProductPage.html?id=3",
+    download_link:"https://drive.google.com/uc?export=download&id=1xBIveIH4i8oRew6vn8NcXRCJv4kT4mg4",
+  preview_link:"source/images/News_images/SmartfordOS 2.0 relise.png",
+  description:`<b>SmartfordOS 2.2</b> - версия <i>SmartfordOS</i>. 
+  Данная версия SmartfordOS была выпущена как исправительное обновление SmartfordOS версии 2.1 
+  `,
 },
 {title:"SmartfordOS 2.1 ",
+  product_page_link: "ProductPage.html?id=4",
   download_link:"https://drive.google.com/uc?export=download&id=1xBIveIH4i8oRew6vn8NcXRCJv4kT4mg4",
-  preview_link:"source/images/News_images/SmartfordOS 2.0 relise.png"
+  preview_link:"source/images/News_images/SmartfordOS 2.0 relise.png",
+  description:`<b>SmartfordOS 2.1</b> - версия <i>SmartfordOS</i>. 
+  Данная версия SmartfordOS была выпущена как исправительное обновление SmartfordOS версии 2.0 
+  `,
 },
 {title:"SmartfordOS 2.0 ",
+ product_page_link: "ProductPage.html?id=5",
   download_link:"https://drive.google.com/uc?export=download&id=1oqbxYhqwFrFTTDbqamvXAq-hih2E9Z2m",
-  preview_link:"source/images/News_images/SmartfordOS 2.0 relise.png"
+  preview_link:"source/images/News_images/SmartfordOS 2.0 relise.png",
+  description:`<b>SmartfordOS 2.0</b> или <i>SmartfordOS 2</i> - первая версия <i>SmartfordOS</i> второго поколения. 
+  Данная версия SmartfordOS была выпущена как крупномасшатабное обновление SmartfordOS 1.0. В нем был полностью переработан дизайн системы и добавлен язык программирования VBA для расширения функциональности.
+  `,
 },
 {title:"SmartfordOS 1.0 ",
+  product_page_link: "ProductPage.html?id=6",
   download_link:"https://drive.google.com/uc?export=download&id=1XQwlCl1HJDTkmrIwBy5a3JOV32eW67Hf",
-  preview_link:"source/images/News_images/SmartfordOS 1.2 relise.png"
+  preview_link:"source/images/News_images/SmartfordOS 1.2 relise.png",
+  description:`<b>SmartfordOS 1.0</b> или <i>SmartfordOS 1</i> - первая версия <i>SmartfordOS</i> первого поколения и ее первая официальная версия. 
+  Выход данной системы символизировал начало новой эры нашей компании и позволил найти новых фанатов и пользователей.
+  `,
 },
 {title:"SmartfordOS beta 1.2 ",
+  product_page_link: "ProductPage.html?id=7",
   download_link:"https://drive.google.com/uc?export=download&id=1bQTYiMs58gWpALgMMsSc-WqM4zoL2H07",
-  preview_link:"source/images/News_images/SmartfordOS 1.2 relise.png"
+  preview_link:"source/images/News_images/SmartfordOS 1.2 relise.png",
+  description:"",
 },
 {title:"SmartfordOS 1.05 ",
+  product_page_link: "ProductPage.html?id=8",
   download_link:"https://drive.google.com/uc?export=download&id=1RfxHzD7AClJ7xdTOgQODWTTsHFTQ4Gjj",
-  preview_link:"source/images/News_images/SmartfordOS 1.2 relise.png"
+  preview_link:"source/images/News_images/SmartfordOS 1.2 relise.png",
+  description:"",
 },
 ]
