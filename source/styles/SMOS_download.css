@@ -28,3 +28,17 @@
     align-items: center;
 }
 
+/*Страница каждой версии системы*/
+
+#product-data-item {
+    background-color:  #2a2a2bb3 ;
+    padding: 1em;
+}
+
+.product-preview {
+    width: 100%;
+    height: 22.5em;
+    border-color: #2d3236;
+    border-radius: 1em;
+    border-style: solid;
+}
