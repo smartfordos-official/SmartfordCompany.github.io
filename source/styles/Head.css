@@ -1,15 +1,4 @@
- 
-html body {
-    background-color: #1b1f22;
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-}  
-
-:root {
-    --navbar-toggler-font-size: 0.1rem;
-    --navbar-toggler-border-color: blue;
-
-}
-
+/*< Главное (css переменные и стиль главных контейнеров) >*/
 
 html {
     font-size: medium;
@@ -17,13 +6,141 @@ html {
     padding: 0;
 }
 
-.emoji{
+html body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-image: radial-gradient(circle at 70% -40%, rgba(59, 130, 246, 0.15), transparent 50%),
+        linear-gradient(rgba(0, 106, 255, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg,rgba(0, 106, 255, 0.1) 1px, transparent 1px);
+    background-color: #000070;
+    background-size: 100% 100%, 50px 50px, 50px 50px;
+}
+
+:root {
+    --navbar-toggler-font-size: 0.1rem;
+    --navbar-toggler-border-color: blue;
+
+}
+
+/*Контейнер жирного текста */
+
+.bold_text {
+    font-weight: bold;
+}
+
+/*Контейнер текста кода */
+
+.code_text {
+    background-color: #2b2b2b;
+    border-radius: 1em;
+    margin: 1em;
+    padding: 0.5em;
+    border-style: solid;
+    border-color: #434446;
+}
+
+/* Изображение в контейнере секции */
+
+section>img {
+    width: 90px;
+    margin: 10px;
+}
+
+/*< Основной контейнер Section и его элементы >*/
+
+/*Контейнер Section*/
+
+section {
+    background: url(images/фон_SmartFordoS3.png);
+    padding-bottom: 250px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+/*Навигационная панель*/
+
+.navbar-site-logo-image {
+    display: block;
+    width: 2.5em;
+}
+
+.navbar-toggler-button-site-logo-image {
+    display: block;
+    width: 1.5em;
+}
+
+.nav-item>.nav-link {
+    color: white;
+}
+
+.nav-item>.nav-link:hover {
+    color: rgb(1, 136, 247);
+}
+
+#nav-bar_list .nav-link.active,
+.navbar-nav {
+    color: rgb(94, 93, 93);
+}
+
+.navbar>.container-fluid>.navbar-toggler {
+    background-color: rgb(12, 12, 186);
+    border-color: var(--navbar-toggler-border-color);
+    border-width: var(--navbar-toggler-font-size);
+    color: white;
+}
+
+.navbar>.container-fluid>.navbar-toggler>.navbar-toggler-icon {
+    background-image: none;
+}
+
+/*Баннер*/
+
+.banner {
+    box-sizing: border-box;
+    width: 100%;
+    aspect-ratio: 10/1;
+    background: url(../images/фон\ SmarFordOS\ 2.png);
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-size: cover;
+    background-position: center;
+    padding: 25px;
+    margin: 0 0 ;
+    border: 1px solid #434446;
+}
+
+.banner>.banner_text {
+    width: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    display: flex;
+    align-items: center;
+    padding: 0.5em;
+}
+
+/*Секция с заголовком и верхним текстом*/
+
+.head-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.head-section>.smartford-logo {
+    margin: 10px;
+    width: 70px;
+}
+
+/*Контейнер с эмодзи*/
+
+.emoji {
     display: inline;
     font-size: 1em;
     margin: 1px;
 }
 
-.emoji img{
+.emoji img {
     display: inline;
     width: 1em;
     height: 1em;
@@ -31,125 +148,52 @@ html {
     size: 21px;
 }
 
-.navbar-site-logo-image {
-  display: block;
-  width: 2.5em;   
-}
+/*Стиль Bootstrap элементов слайд-шоу*/
 
-.navbar-toggler-button-site-logo-image {
-  display: block;
-  width: 1.5em;   
-}
-
-.nav-item>.nav-link {
-    color: white;
-}
-
-
-
-.nav-item>.nav-link:hover{
-    color: rgb(1, 136, 247);
-}
-
-#nav-bar_list .nav-link.active, .navbar-nav{
-    color: rgb(94, 93, 93);}
-
-section {
-    text-align: center;
-    color: rgb(255, 255, 255) ;
-}
-
-.navbar > .container-fluid >  .navbar-toggler {
-    background-color: rgb(12, 12, 186);
-    border-color: var(--navbar-toggler-border-color);
-  border-width: var(--navbar-toggler-font-size);
-  color: white;
-}
-
-.navbar > .container-fluid >  .navbar-toggler > .navbar-toggler-icon {
-  background-image: none;
-}
-
-.container-fluid > .row{
+.container-fluid>.row {
     display: flex;
- justify-content: center;
- align-items: center;
+    justify-content: center;
+    align-items: center;
 }
 
 .carousel-inner {
     margin: auto auto;
 }
 
-.carousel-item > .d-block > .row 
-> div > img {
+.carousel-item>.d-block>.row>div>img {
     border-radius: 1em;
     border-style: solid;
     border-color: #2d3236;
 }
 
-.carousel-item > .d-block > .row {
- display: flex;
- flex-direction: column;
- justify-content: center;
- align-items: center;
+.carousel-item>.d-block>.row {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 .slide-text {
     margin: auto auto;
 }
 
-section>img {
-    width: 90px;
-    margin: 10px;
-}
-
-p>.bold_text {
-font-weight: bold;
-}
-
-.code_text {
-  background-color: #2b2b2b; 
-  border-radius: 1em;
-  margin: 1em;
-  padding: 0.5em;
-  border-style: solid;
-  border-color:  #434446;
-}
-
-section {
-  background: url(images/фон_SmartFordoS3.png);
-  padding-bottom: 250px;
-
-
-}
-
-.head-section  {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-}
-
-.head-section > .smartford-logo {
-    margin: 10px;
-    width: 70px;
-}
+/*Подвал сайта*/
 
 footer {
     background-color: rgb(44, 44, 44);
-     height: 100%;
+    height: 100%;
     color: white;
     margin: none;
     text-align: center;
 }
 
-footer > p {
+footer>p {
     margin: 0;
     padding: 0.5em;
-    
+
 }
 
-footer > .sponsors {
+footer>.sponsors {
     display: flex;
     flex-direction: row;
     justify-content: left;
@@ -157,20 +201,23 @@ footer > .sponsors {
     margin: 1em;
 }
 
-.sponsors > a > .sponsors-logo {
-margin: 1em;
-}
-
-@media (max-width:800px) {
- #carouselExampleIndicators > .carousel-indicators  {
-    display: none;
- }
- footer > .sponsors {
-    display: flex;
-    flex-direction: column;
-    justify-content: left;
-    align-items: center;
+.sponsors>a>.sponsors-logo {
     margin: 1em;
 }
+
+/*Медиа обработчик*/
+
+@media (max-width:800px) {
+    #carouselExampleIndicators>.carousel-indicators {
+        display: none;
+    }
+
+    footer>.sponsors {
+        display: flex;
+        flex-direction: column;
+        justify-content: left;
+        align-items: center;
+        margin: 1em;
+    }
 
 }
