@@ -49,13 +49,22 @@
 
 #product-data-item {
     background-color:  #2a2a2bb3 ;
-    padding: 1em;
+    border-radius: 15px;
+    padding-bottom: 15px;
+}
+
+#product-prev-item{
+    padding: 0;
+    margin: 0;
+    padding-inline: 0;
+    width: 100%;
 }
 
 .product-preview {
     width: 100%;
-    aspect-ratio: 5/3;
+    aspect-ratio: 5/1.25;
+    object-fit: cover;
     border-color: #2d3236;
-    border-radius: 1em;
+    border-radius: 15px;
     border-style: solid;
 }
