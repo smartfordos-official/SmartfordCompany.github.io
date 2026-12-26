@@ -80,7 +80,19 @@ const Newsdatabase = [{
   }, preview: "source/images/News_images/SmartfordOS 2.0 relise.png", text: `
   <p>
     Новое обновление сайта добавило для каждой версии системы в магазине свою страницу.
-  </p><p>У каждой версии ситемы теперь есть свое описание, которое вы можете прочитать перейдя на страницу ондой из систем.</p>`, author: "Smartford Insider"
+  </p><p>У каждой версии системы теперь есть свое описание, которое вы можете прочитать перейдя на страницу ондой из систем.</p>`, author: "Smartford Insider"
+},
+{
+  id: 9, name: "Планы развития на 2027 год", data: {
+    day: "26.", month: "12.", year: "2026",
+  }, preview: "source/images/News_images/SmartfordOS (2026 to end).png", text: `
+  <p>
+    2026 год подходит к концу и поэтому в Smartford Company уже подготовили планы развития на 2027 год.  
+  </p>
+  <p>В список этих планов входят такие важные вещи как: Выпуск SmartFordOS 3 на базе Веб-стека (HTML, CSS, JavaScript-TypeScript), окончание поддержки SmartFordOS 2.0 и создание системы аккаунтов SMOS для сохранения данных пользователя.</p>
+  <p>Также мы бы хотели поздравить пользователей SMOS с прошедшим рождеством и наступающим новым 2027 годом!</p>
+  <p>Мы надеемся что следующий год будет более продуктивным, ярким и счастливым чем текущий.</p>
+  `, author: "Smartford Insider"
 }]
 
 // БД продуктов в магазине 
@@ -470,7 +482,7 @@ const renderProductPage = (id) => {
   const product_data_item = document.getElementById('product-data-item')
   const product_data = SMOSdatabase[id - 1]
   product_data_item.innerHTML += `
-                <div class="col-lg-5 col-md-12"><img src="${product_data.preview_link}" class="product-preview"></div>
+                <div class="col-lg-12 col-md-12 product-preview-container" id="product-prev-item"><img src="${product_data.preview_link}" class="product-preview"></div>
                 <div class="col-lg-7 col-md-12">
                     <div class="row">
                     <div class="col-lg-12 col-md-12"><h2>${product_data.title}</h2></div>
